@@ -1,0 +1,8 @@
+../Core/Src/k_mem.c:12:5:k_mem_init	16	static,ignoring_inline_asm
+../Core/Src/k_mem.c:24:7:k_mem_alloc	24	static,ignoring_inline_asm
+../Core/Src/k_mem.c:37:5:k_mem_dealloc	24	static,ignoring_inline_asm
+../Core/Src/k_mem.c:50:5:k_mem_count_extfrag	24	static,ignoring_inline_asm
+../Core/Src/k_mem.c:63:5:osMemInit	24	static
+../Core/Src/k_mem.c:84:7:osMemAlloc	32	static
+../Core/Src/k_mem.c:156:5:osMemDealloc	56	static
+../Core/Src/k_mem.c:242:5:kMemCountExtFrag	24	static
